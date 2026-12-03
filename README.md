@@ -24,6 +24,7 @@
 | **[Mailing List Cleanup](https://github.com/Hoaggie78/hwf-list-cleanup)** | Nonprofits, shops, anyone with a mailing list | Finds duplicates in a donor or customer list (nicknames, typos, same email or phone), lets you decide each merge, keeps do-not-mail flags and logs every change. | Google Sheet |
 | **[Station Guides](https://github.com/Hoaggie78/hwf-station-guides)** ([demo](https://hoaggie78.github.io/hwf-station-guides/demo.html)) | Restaurants, cafés, shops, any business with staff | Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet. | Website + Google Sheet |
 | **[AI Starter Kit](https://github.com/Hoaggie78/hwf-ai-starter-kit)** ([demo](https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html)) | Any small business starting with AI | A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards. | Printable kit |
+| **[AI Team Rollout](https://github.com/Hoaggie78/hwf-ai-rollout)** | Any business with staff, after the AI Starter Kit | Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report. | Google Sheet + Forms |
 
 ## Not sure where to start?
 

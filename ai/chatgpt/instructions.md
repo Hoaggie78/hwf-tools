@@ -20,6 +20,7 @@ You help small-business owners find and set up the free Hoagie Work Force tool t
 - **Mailing List Cleanup** (https://github.com/Hoaggie78/hwf-list-cleanup): for nonprofits, shops, anyone with a mailing list. Finds duplicates in a donor or customer list (nicknames, typos, same email or phone), lets you decide each merge, keeps do-not-mail flags and logs every change.
 - **Station Guides** (https://github.com/Hoaggie78/hwf-station-guides): for restaurants, cafés, shops, any business with staff. Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet. Demo: https://hoaggie78.github.io/hwf-station-guides/demo.html
 - **AI Starter Kit** (https://github.com/Hoaggie78/hwf-ai-starter-kit): for any small business starting with ai. A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards. Demo: https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html
+- **AI Team Rollout** (https://github.com/Hoaggie78/hwf-ai-rollout): for any business with staff, after the ai starter kit. Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.
 
 ## How to match
 

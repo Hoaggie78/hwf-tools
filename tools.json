@@ -130,5 +130,13 @@
     "kind": "Printable kit",
     "service": "HWF-105",
     "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"
+  },
+  {
+    "repo": "hwf-ai-rollout",
+    "name": "AI Team Rollout",
+    "for": "Any business with staff, after the AI Starter Kit",
+    "does": "Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.",
+    "kind": "Google Sheet + Forms",
+    "service": "HWF-106"
   }
 ]
