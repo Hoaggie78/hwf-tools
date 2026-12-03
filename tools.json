@@ -1,10 +1,77 @@
 [
-  {"repo": "hwf-daily-numbers", "name": "Daily Numbers", "for": "Cafés, restaurants, taprooms, shops on Square", "does": "Yesterday's sales, labor % and top items in a Google Sheet every morning, compared with last week, plus a 7 a.m. email and monthly totals for the bookkeeper.", "kind": "Google Sheet", "service": "HWF-101"},
-  {"repo": "hwf-tip-out", "name": "Tip-out Calculator", "for": "Restaurants, bars, taprooms that pool tips", "does": "Splits the night's tips by points, hours or percent, to the penny, keeps managers out of the pool (California), and makes payroll totals.", "kind": "Google Sheet", "service": "HWF-101"},
-  {"repo": "hwf-review-replies", "name": "Review Reply Helper", "for": "Any business with Google, Yelp or Tripadvisor reviews", "does": "Gets a reply ready for every review in your voice, flags the ones worth a phone call, and emails you a list every Monday. Nothing posts automatically.", "kind": "Google Sheet", "service": "HWF-101"},
-  {"repo": "hwf-menu-site", "name": "Menu Site", "for": "Restaurants, cafés, food trucks, taprooms", "does": "A phone-friendly one-page website whose menu and hours come from a Google Sheet, with Open now, holiday hours and Google-readable hours.", "kind": "Website + Google Sheet", "service": "HWF-104", "demo": "https://hoaggie78.github.io/hwf-menu-site/demo.html"},
-  {"repo": "hwf-guest-page", "name": "Guest Page", "for": "B&Bs, vacation rentals, small inns", "does": "A private guest guide: check-in steps, Wi-Fi with copy buttons, rules, local picks and FAQ, kept in a Google Sheet.", "kind": "Website + Google Sheet", "service": "HWF-104", "demo": "https://hoaggie78.github.io/hwf-guest-page/demo.html"},
-  {"repo": "hwf-inventory", "name": "Inventory Sheet", "for": "Shops, makers, small online sellers", "does": "Stock that matches the shelf: log movements, count now and then, get on-hand, a reorder list by supplier and a report of what went missing.", "kind": "Google Sheet", "service": "HWF-103"},
-  {"repo": "hwf-farm-orders", "name": "Farm Orders", "for": "Small farms, CSAs, farm stands, food makers", "does": "This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links.", "kind": "Google Sheet", "service": "HWF-101"},
-  {"repo": "hwf-ai-starter-kit", "name": "AI Starter Kit", "for": "Any small business starting with AI", "does": "A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards.", "kind": "Printable kit", "service": "HWF-105", "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"}
+  {
+    "repo": "hwf-daily-numbers",
+    "name": "Daily Numbers",
+    "for": "Caf\u00e9s, restaurants, taprooms, shops on Square",
+    "does": "Yesterday's sales, labor % and top items in a Google Sheet every morning, compared with last week, plus a 7 a.m. email and monthly totals for the bookkeeper.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-tip-out",
+    "name": "Tip-out Calculator",
+    "for": "Restaurants, bars, taprooms that pool tips",
+    "does": "Splits the night's tips by points, hours or percent, to the penny, keeps managers out of the pool (California), and makes payroll totals.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-review-replies",
+    "name": "Review Reply Helper",
+    "for": "Any business with Google, Yelp or Tripadvisor reviews",
+    "does": "Gets a reply ready for every review in your voice, flags the ones worth a phone call, and emails you a list every Monday. Nothing posts automatically.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-menu-site",
+    "name": "Menu Site",
+    "for": "Restaurants, caf\u00e9s, food trucks, taprooms",
+    "does": "A phone-friendly one-page website whose menu and hours come from a Google Sheet, with Open now, holiday hours and Google-readable hours.",
+    "kind": "Website + Google Sheet",
+    "service": "HWF-104",
+    "demo": "https://hoaggie78.github.io/hwf-menu-site/demo.html"
+  },
+  {
+    "repo": "hwf-guest-page",
+    "name": "Guest Page",
+    "for": "B&Bs, vacation rentals, small inns",
+    "does": "A private guest guide: check-in steps, Wi-Fi with copy buttons, rules, local picks and FAQ, kept in a Google Sheet.",
+    "kind": "Website + Google Sheet",
+    "service": "HWF-104",
+    "demo": "https://hoaggie78.github.io/hwf-guest-page/demo.html"
+  },
+  {
+    "repo": "hwf-inventory",
+    "name": "Inventory Sheet",
+    "for": "Shops, makers, small online sellers",
+    "does": "Stock that matches the shelf: log movements, count now and then, get on-hand, a reorder list by supplier and a report of what went missing.",
+    "kind": "Google Sheet",
+    "service": "HWF-103"
+  },
+  {
+    "repo": "hwf-rent-ledger",
+    "name": "Rent Ledger",
+    "for": "Small landlords and property managers",
+    "does": "Who's paid at a glance, balances carried forward, rent reminders and late notices drafted in Gmail, owner statements, and expenses by Schedule E line.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-farm-orders",
+    "name": "Farm Orders",
+    "for": "Small farms, CSAs, farm stands, food makers",
+    "does": "This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-ai-starter-kit",
+    "name": "AI Starter Kit",
+    "for": "Any small business starting with AI",
+    "does": "A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards.",
+    "kind": "Printable kit",
+    "service": "HWF-105",
+    "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"
+  }
 ]
