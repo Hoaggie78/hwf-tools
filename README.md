@@ -1,0 +1,41 @@
+# Free tools for small businesses
+
+**Simple, free tools that take a chore off a small business owner's plate.** Each one is a Google Sheet, a small website or a printable kit, with a step-by-step guide written for people who've never coded, and a free helper for Claude or ChatGPT that walks you through it.
+
+*Made by [Hoagie Work Force](https://hoagieworkforce.com), hands-on AI and automation help for small businesses in Humboldt County, California. Everything here is MIT licensed: free to use, change and share.*
+
+**Browse them as a page:** [hoaggie78.github.io/hwf-tools](https://hoaggie78.github.io/hwf-tools/)
+
+| Tool | Who it's for | What it does | Kind |
+|---|---|---|---|
+| **[Daily Numbers](https://github.com/Hoaggie78/hwf-daily-numbers)** | Cafés, restaurants, taprooms, shops on Square | Yesterday's sales, labor % and top items in a Google Sheet every morning, compared with last week, plus a 7 a.m. email and monthly totals for the bookkeeper. | Google Sheet |
+| **[Tip-out Calculator](https://github.com/Hoaggie78/hwf-tip-out)** | Restaurants, bars, taprooms that pool tips | Splits the night's tips by points, hours or percent, to the penny, keeps managers out of the pool (California), and makes payroll totals. | Google Sheet |
+| **[Review Reply Helper](https://github.com/Hoaggie78/hwf-review-replies)** | Any business with Google, Yelp or Tripadvisor reviews | Gets a reply ready for every review in your voice, flags the ones worth a phone call, and emails you a list every Monday. Nothing posts automatically. | Google Sheet |
+| **[Menu Site](https://github.com/Hoaggie78/hwf-menu-site)** ([demo](https://hoaggie78.github.io/hwf-menu-site/demo.html)) | Restaurants, cafés, food trucks, taprooms | A phone-friendly one-page website whose menu and hours come from a Google Sheet, with Open now, holiday hours and Google-readable hours. | Website + Google Sheet |
+| **[Guest Page](https://github.com/Hoaggie78/hwf-guest-page)** ([demo](https://hoaggie78.github.io/hwf-guest-page/demo.html)) | B&Bs, vacation rentals, small inns | A private guest guide: check-in steps, Wi-Fi with copy buttons, rules, local picks and FAQ, kept in a Google Sheet. | Website + Google Sheet |
+| **[Inventory Sheet](https://github.com/Hoaggie78/hwf-inventory)** | Shops, makers, small online sellers | Stock that matches the shelf: log movements, count now and then, get on-hand, a reorder list by supplier and a report of what went missing. | Google Sheet |
+| **[Farm Orders](https://github.com/Hoaggie78/hwf-farm-orders)** | Small farms, CSAs, farm stands, food makers | This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links. | Google Sheet |
+| **[AI Starter Kit](https://github.com/Hoaggie78/hwf-ai-starter-kit)** ([demo](https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html)) | Any small business starting with AI | A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards. | Printable kit |
+
+## Not sure where to start?
+
+1. Do the **[AI Starter Kit](https://github.com/Hoaggie78/hwf-ai-starter-kit)** checkup: one week, 5 minutes a day, to find your 3 best tasks.
+2. Or add the **one helper for all the tools** to Claude or ChatGPT ([ai/README.md](ai/README.md)), tell it what eats your time, and it tells you which tool fits and walks you through setting it up.
+
+## How every tool works
+
+- **Free and yours.** It lives in your own Google account. Hoagie Work Force can't see your data.
+- **Set up by copying one file.** Each guide says exactly what to click, including Google's "unverified app" screen and why it appears.
+- **Made-up sample data** in every tool, so you can try it before you put in your own.
+- **A troubleshooting table** that matches every error message to what to do.
+- **A Claude and ChatGPT helper** in each repo's `ai/` folder.
+
+## Want it done for you?
+
+Every tool is also a fixed-price Hoagie Work Force job: we set it up at your business, connect it to your systems, and show your team how to use it. A price agreed in writing first, and 30 days of free fixes.
+
+**[Book a free session](https://hoagieworkforce.com/#contact)** · call or text **(707) 502-2302** · **contact@hoagieworkforce.com**
+
+## License
+
+[MIT](LICENSE)
