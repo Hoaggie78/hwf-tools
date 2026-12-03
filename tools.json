@@ -82,6 +82,15 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-station-guides",
+    "name": "Station Guides",
+    "for": "Restaurants, caf\u00e9s, shops, any business with staff",
+    "does": "Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet.",
+    "kind": "Website + Google Sheet",
+    "service": "HWF-106",
+    "demo": "https://hoaggie78.github.io/hwf-station-guides/demo.html"
+  },
+  {
     "repo": "hwf-ai-starter-kit",
     "name": "AI Starter Kit",
     "for": "Any small business starting with AI",

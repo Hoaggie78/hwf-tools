@@ -18,6 +18,7 @@
 | **[Inventory Sheet](https://github.com/Hoaggie78/hwf-inventory)** | Shops, makers, small online sellers | Stock that matches the shelf: log movements, count now and then, get on-hand, a reorder list by supplier and a report of what went missing. | Google Sheet |
 | **[Rent Ledger](https://github.com/Hoaggie78/hwf-rent-ledger)** | Small landlords and property managers | Who's paid at a glance, balances carried forward, rent reminders and late notices drafted in Gmail, owner statements, and expenses by Schedule E line. | Google Sheet |
 | **[Farm Orders](https://github.com/Hoaggie78/hwf-farm-orders)** | Small farms, CSAs, farm stands, food makers | This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links. | Google Sheet |
+| **[Station Guides](https://github.com/Hoaggie78/hwf-station-guides)** ([demo](https://hoaggie78.github.io/hwf-station-guides/demo.html)) | Restaurants, cafés, shops, any business with staff | Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet. | Website + Google Sheet |
 | **[AI Starter Kit](https://github.com/Hoaggie78/hwf-ai-starter-kit)** ([demo](https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html)) | Any small business starting with AI | A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards. | Printable kit |
 
 ## Not sure where to start?
