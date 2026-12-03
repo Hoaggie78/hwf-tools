@@ -16,6 +16,14 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-order-guide",
+    "name": "Order Guide",
+    "for": "Restaurants, caf\u00e9s, pizzerias, bakeries",
+    "does": "Compares supplier prices per pound, gallon or each, shows the cheapest supplier for every item, flags price creep, and splits the weekly order.",
+    "kind": "Google Sheet",
+    "service": "HWF-102"
+  },
+  {
     "repo": "hwf-review-replies",
     "name": "Review Reply Helper",
     "for": "Any business with Google, Yelp or Tripadvisor reviews",
