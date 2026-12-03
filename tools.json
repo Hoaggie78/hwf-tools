@@ -82,6 +82,14 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-list-cleanup",
+    "name": "Mailing List Cleanup",
+    "for": "Nonprofits, shops, anyone with a mailing list",
+    "does": "Finds duplicates in a donor or customer list (nicknames, typos, same email or phone), lets you decide each merge, keeps do-not-mail flags and logs every change.",
+    "kind": "Google Sheet",
+    "service": "HWF-103"
+  },
+  {
     "repo": "hwf-station-guides",
     "name": "Station Guides",
     "for": "Restaurants, caf\u00e9s, shops, any business with staff",
