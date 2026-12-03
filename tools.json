@@ -66,6 +66,14 @@
     "service": "HWF-103"
   },
   {
+    "repo": "hwf-keg-float",
+    "name": "Keg Float",
+    "for": "Breweries, cideries and wineries that self-distribute",
+    "does": "Kegs out at every account and size, how long the oldest has been gone, deposits held, who to chase (with the message), and where each labeled keg was last seen.",
+    "kind": "Google Sheet",
+    "service": "HWF-103"
+  },
+  {
     "repo": "hwf-rent-ledger",
     "name": "Rent Ledger",
     "for": "Small landlords and property managers",
