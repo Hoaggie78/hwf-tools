@@ -90,6 +90,14 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-overdue-invoices",
+    "name": "Overdue Invoices",
+    "for": "Trades, landscapers, consultants, anyone who sends invoices",
+    "does": "Turns your open-invoices export into a Monday follow-up list, with one polite reminder per customer at 15, 30 and 60 days and a call list.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
     "repo": "hwf-farm-orders",
     "name": "Farm Orders",
     "for": "Small farms, CSAs, farm stands, food makers",
