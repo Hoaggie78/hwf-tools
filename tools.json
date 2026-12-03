@@ -82,6 +82,14 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-expiry-tracker",
+    "name": "Expiry Tracker",
+    "for": "Contractors, property managers, restaurants, any business with permits",
+    "does": "Tracks expiring insurance certificates, licenses, permits and food handler cards, and drafts reminders 30 and 14 days ahead.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
     "repo": "hwf-farm-orders",
     "name": "Farm Orders",
     "for": "Small farms, CSAs, farm stands, food makers",
