@@ -50,6 +50,14 @@
     "demo": "https://hoaggie78.github.io/hwf-guest-page/demo.html"
   },
   {
+    "repo": "hwf-turnover",
+    "name": "Turnover Calendar",
+    "for": "Vacation rentals, B&Bs, small inns",
+    "does": "Merges Airbnb, VRBO and Booking.com calendars, lists every turnover with back-to-back days flagged, warns about double bookings, and emails your cleaner each morning.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
     "repo": "hwf-inventory",
     "name": "Inventory Sheet",
     "for": "Shops, makers, small online sellers",
