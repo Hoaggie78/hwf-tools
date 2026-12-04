@@ -138,5 +138,29 @@
     "does": "Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.",
     "kind": "Google Sheet + Forms",
     "service": "HWF-106"
+  },
+  {
+    "repo": "hwf-local-ai-bench",
+    "name": "Local AI Bench",
+    "for": "Anyone deciding whether to run AI privately on their own computer",
+    "does": "Times real business jobs (sorting email, summarising a lease, reading invoices) with AI running on your own computer, checks the answers, and tells you which model size your computer can handle.",
+    "kind": "Benchmark + checker",
+    "service": "HWF-105"
+  },
+  {
+    "repo": "hwf-private-minutes",
+    "name": "Private Minutes",
+    "for": "Nonprofit boards, small offices, committees",
+    "does": "Drop a meeting recording in a folder and get draft minutes in your format, with motions, votes and action items, a consent check, and nothing sent online.",
+    "kind": "Mac tool (local AI)",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-office-ai-box",
+    "name": "Office AI Box",
+    "for": "Offices with private information: client files, employee records, donor lists",
+    "does": "A private AI computer for the office: staff chat, answers from your handbook and meeting notes, all on a Mac in your building, with an install script, a care plan and plain-English paperwork.",
+    "kind": "Install kit (local AI)",
+    "service": "HWF-101"
   }
 ]

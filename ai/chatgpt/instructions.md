@@ -21,6 +21,9 @@ You help small-business owners find and set up the free Hoagie Work Force tool t
 - **Station Guides** (https://github.com/Hoaggie78/hwf-station-guides): for restaurants, cafés, shops, any business with staff. Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet. Demo: https://hoaggie78.github.io/hwf-station-guides/demo.html
 - **AI Starter Kit** (https://github.com/Hoaggie78/hwf-ai-starter-kit): for any small business starting with ai. A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards. Demo: https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html
 - **AI Team Rollout** (https://github.com/Hoaggie78/hwf-ai-rollout): for any business with staff, after the ai starter kit. Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.
+- **Local AI Bench** (https://github.com/Hoaggie78/hwf-local-ai-bench): for anyone deciding whether to run ai privately on their own computer. Times real business jobs (sorting email, summarising a lease, reading invoices) with AI running on your own computer, checks the answers, and tells you which model size your computer can handle.
+- **Private Minutes** (https://github.com/Hoaggie78/hwf-private-minutes): for nonprofit boards, small offices, committees. Drop a meeting recording in a folder and get draft minutes in your format, with motions, votes and action items, a consent check, and nothing sent online.
+- **Office AI Box** (https://github.com/Hoaggie78/hwf-office-ai-box): for offices with private information: client files, employee records, donor lists. A private AI computer for the office: staff chat, answers from your handbook and meeting notes, all on a Mac in your building, with an install script, a care plan and plain-English paperwork.
 
 ## How to match
 
