@@ -66,6 +66,14 @@
     "service": "HWF-103"
   },
   {
+    "repo": "hwf-listing-studio",
+    "name": "Listing Studio",
+    "for": "Makers, galleries and shops selling online",
+    "does": "Writes product titles, descriptions, tags and alt text in batches, in your voice, flags any claim you didn't make, and fills your own Shopify or Square import file.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
     "repo": "hwf-keg-float",
     "name": "Keg Float",
     "for": "Breweries, cideries and wineries that self-distribute",
