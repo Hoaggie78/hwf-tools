@@ -1,93 +1,19 @@
 [
   {
-    "repo": "hwf-daily-numbers",
-    "name": "Daily Numbers",
-    "for": "Caf\u00e9s, restaurants, taprooms, shops on Square",
-    "does": "Yesterday's sales, labor % and top items in a Google Sheet every morning, compared with last week, plus a 7 a.m. email and monthly totals for the bookkeeper.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-tip-out",
-    "name": "Tip-out Calculator",
-    "for": "Restaurants, bars, taprooms that pool tips",
-    "does": "Splits the night's tips by points, hours or percent, to the penny, keeps managers out of the pool (California), and makes payroll totals.",
+    "repo": "hwf-overdue-invoices",
+    "name": "Overdue Invoices",
+    "for": "Trades, landscapers, consultants, anyone who sends invoices",
+    "does": "Turns your open-invoices export into a Monday follow-up list, with one polite reminder per customer at 15, 30 and 60 days and a call list.",
     "kind": "Google Sheet",
     "service": "HWF-101"
   },
   {
     "repo": "hwf-order-guide",
     "name": "Order Guide",
-    "for": "Restaurants, caf\u00e9s, pizzerias, bakeries",
+    "for": "Restaurants, cafés, pizzerias, bakeries",
     "does": "Compares supplier prices per pound, gallon or each, shows the cheapest supplier for every item, flags price creep, and splits the weekly order.",
     "kind": "Google Sheet",
     "service": "HWF-102"
-  },
-  {
-    "repo": "hwf-review-replies",
-    "name": "Review Reply Helper",
-    "for": "Any business with Google, Yelp or Tripadvisor reviews",
-    "does": "Gets a reply ready for every review in your voice, flags the ones worth a phone call, and emails you a list every Monday. Nothing posts automatically.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-menu-site",
-    "name": "Menu Site",
-    "for": "Restaurants, caf\u00e9s, food trucks, taprooms",
-    "does": "A phone-friendly one-page website whose menu and hours come from a Google Sheet, with Open now, holiday hours and Google-readable hours.",
-    "kind": "Website + Google Sheet",
-    "service": "HWF-104",
-    "demo": "https://hoaggie78.github.io/hwf-menu-site/demo.html"
-  },
-  {
-    "repo": "hwf-guest-page",
-    "name": "Guest Page",
-    "for": "B&Bs, vacation rentals, small inns",
-    "does": "A private guest guide: check-in steps, Wi-Fi with copy buttons, rules, local picks and FAQ, kept in a Google Sheet.",
-    "kind": "Website + Google Sheet",
-    "service": "HWF-104",
-    "demo": "https://hoaggie78.github.io/hwf-guest-page/demo.html"
-  },
-  {
-    "repo": "hwf-turnover",
-    "name": "Turnover Calendar",
-    "for": "Vacation rentals, B&Bs, small inns",
-    "does": "Merges Airbnb, VRBO and Booking.com calendars, lists every turnover with back-to-back days flagged, warns about double bookings, and emails your cleaner each morning.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-inventory",
-    "name": "Inventory Sheet",
-    "for": "Shops, makers, small online sellers",
-    "does": "Stock that matches the shelf: log movements, count now and then, get on-hand, a reorder list by supplier and a report of what went missing.",
-    "kind": "Google Sheet",
-    "service": "HWF-103"
-  },
-  {
-    "repo": "hwf-listing-studio",
-    "name": "Listing Studio",
-    "for": "Makers, galleries and shops selling online",
-    "does": "Writes product titles, descriptions, tags and alt text in batches, in your voice, flags any claim you didn't make, and fills your own Shopify or Square import file.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-keg-float",
-    "name": "Keg Float",
-    "for": "Breweries, cideries and wineries that self-distribute",
-    "does": "Kegs out at every account and size, how long the oldest has been gone, deposits held, who to chase (with the message), and where each labeled keg was last seen.",
-    "kind": "Google Sheet",
-    "service": "HWF-103"
-  },
-  {
-    "repo": "hwf-rent-ledger",
-    "name": "Rent Ledger",
-    "for": "Small landlords and property managers",
-    "does": "Who's paid at a glance, balances carried forward, rent reminders and late notices drafted in Gmail, owner statements, and expenses by Schedule E line.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
   },
   {
     "repo": "hwf-expiry-tracker",
@@ -98,62 +24,12 @@
     "service": "HWF-101"
   },
   {
-    "repo": "hwf-overdue-invoices",
-    "name": "Overdue Invoices",
-    "for": "Trades, landscapers, consultants, anyone who sends invoices",
-    "does": "Turns your open-invoices export into a Monday follow-up list, with one polite reminder per customer at 15, 30 and 60 days and a call list.",
+    "repo": "hwf-listing-studio",
+    "name": "Listing Studio",
+    "for": "Makers, galleries and shops selling online",
+    "does": "Writes product titles, descriptions, tags and alt text in batches, in your voice, flags any claim you didn't make, and fills your own Shopify or Square import file.",
     "kind": "Google Sheet",
     "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-farm-orders",
-    "name": "Farm Orders",
-    "for": "Small farms, CSAs, farm stands, food makers",
-    "does": "This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links.",
-    "kind": "Google Sheet",
-    "service": "HWF-101"
-  },
-  {
-    "repo": "hwf-list-cleanup",
-    "name": "Mailing List Cleanup",
-    "for": "Nonprofits, shops, anyone with a mailing list",
-    "does": "Finds duplicates in a donor or customer list (nicknames, typos, same email or phone), lets you decide each merge, keeps do-not-mail flags and logs every change.",
-    "kind": "Google Sheet",
-    "service": "HWF-103"
-  },
-  {
-    "repo": "hwf-station-guides",
-    "name": "Station Guides",
-    "for": "Restaurants, caf\u00e9s, shops, any business with staff",
-    "does": "Step-by-step opening, closing and register guides on a phone from a QR code at each station, with checkboxes and what-to-do-if, kept in a Google Sheet.",
-    "kind": "Website + Google Sheet",
-    "service": "HWF-106",
-    "demo": "https://hoaggie78.github.io/hwf-station-guides/demo.html"
-  },
-  {
-    "repo": "hwf-ai-starter-kit",
-    "name": "AI Starter Kit",
-    "for": "Any small business starting with AI",
-    "does": "A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards.",
-    "kind": "Printable kit",
-    "service": "HWF-105",
-    "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"
-  },
-  {
-    "repo": "hwf-ai-rollout",
-    "name": "AI Team Rollout",
-    "for": "Any business with staff, after the AI Starter Kit",
-    "does": "Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.",
-    "kind": "Google Sheet + Forms",
-    "service": "HWF-106"
-  },
-  {
-    "repo": "hwf-local-ai-bench",
-    "name": "Local AI Bench",
-    "for": "Anyone deciding whether to run AI privately on their own computer",
-    "does": "Times real business jobs (sorting email, summarising a lease, reading invoices) with AI running on your own computer, checks the answers, and tells you which model size your computer can handle.",
-    "kind": "Benchmark + checker",
-    "service": "HWF-105"
   },
   {
     "repo": "hwf-private-minutes",
@@ -164,11 +40,28 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-local-ai-bench",
+    "name": "Local AI Bench",
+    "for": "Anyone deciding whether to run AI privately on their own computer",
+    "does": "Times real business jobs (sorting email, summarising a lease, reading invoices) with AI running on your own computer, checks the answers, and tells you which model size your computer can handle.",
+    "kind": "Benchmark + checker",
+    "service": "HWF-105"
+  },
+  {
     "repo": "hwf-office-ai-box",
     "name": "Office AI Box",
     "for": "Offices with private information: client files, employee records, donor lists",
     "does": "A private AI computer for the office: staff chat, answers from your handbook and meeting notes, all on a Mac in your building, with an install script, a care plan and plain-English paperwork.",
     "kind": "Install kit (local AI)",
     "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-ai-starter-kit",
+    "name": "AI Starter Kit",
+    "for": "Any small business starting with AI",
+    "does": "A one-week AI checkup, a staff 'How we use AI here' guide with a never-paste list, and 35 printable prompt cards.",
+    "kind": "Printable kit",
+    "service": "HWF-105",
+    "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"
   }
 ]
