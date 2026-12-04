@@ -32,6 +32,22 @@
     "service": "HWF-101"
   },
   {
+    "repo": "hwf-farm-orders",
+    "name": "Farm Orders",
+    "for": "Small farms, CSAs, farm stands, food makers",
+    "does": "This week's CSA shares and orders into a harvest list, printable packing slips and a delivery route with Google Maps links.",
+    "kind": "Google Sheet",
+    "service": "HWF-101"
+  },
+  {
+    "repo": "hwf-keg-float",
+    "name": "Keg Float",
+    "for": "Breweries, cideries and wineries that self-distribute",
+    "does": "Kegs out at every account and size, how long the oldest has been gone, deposits held, who to chase (with the message), and where each labeled keg was last seen.",
+    "kind": "Google Sheet",
+    "service": "HWF-103"
+  },
+  {
     "repo": "hwf-private-minutes",
     "name": "Private Minutes",
     "for": "Nonprofit boards, small offices, committees",
@@ -63,5 +79,13 @@
     "kind": "Printable kit",
     "service": "HWF-105",
     "demo": "https://hoaggie78.github.io/hwf-ai-starter-kit/cards.html"
+  },
+  {
+    "repo": "hwf-ai-rollout",
+    "name": "AI Team Rollout",
+    "for": "Any business with staff, after the AI Starter Kit",
+    "does": "Trains and signs off your team on your AI house rules, logs the time AI saves, takes no-blame problem reports, and emails you a monthly report.",
+    "kind": "Google Sheet + Forms",
+    "service": "HWF-106"
   }
 ]
