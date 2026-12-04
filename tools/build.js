@@ -95,7 +95,7 @@ ${cards}
 function skill() {
   return `---
 name: hoagie-tools
-description: Points a small-business owner to the right free Hoagie Work Force tool for the chore that's eating their time (daily sales sheet, tip-out, review replies, menu website, guest guide, inventory, farm orders, AI starter kit) and walks them through setting it up. Use when an owner describes a repetitive task, asks what free tools could help their business, or mentions Hoagie Work Force tools.
+description: Points a small-business owner to the right free Hoagie Work Force tool for the chore that's eating their time (Google Sheet tools, simple websites, private local-AI tools, the AI starter kit) and walks them through setting it up. Use when an owner describes a repetitive task, asks what free tools could help their business, or mentions Hoagie Work Force tools.
 ---
 
 # Hoagie Work Force tools helper
@@ -104,7 +104,7 @@ You help small-business owners find and set up the free Hoagie Work Force tool t
 
 ## The tools
 
-${TOOLS.map((t) => '- **' + t.name + '** (' + gh(t) + '): for ' + t.for.toLowerCase() + '. ' + t.does + (t.demo ? ' Demo: ' + t.demo : '')).join('\n')}
+${TOOLS.map((t) => '- **' + t.name + '** (github.com/Hoaggie78/' + t.repo + '): for ' + t.for.toLowerCase() + '. ' + t.does + (t.demo ? ' Demo: ' + t.demo : '')).join('\n')}
 
 ## How to match
 
