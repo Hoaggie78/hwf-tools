@@ -20,7 +20,7 @@ function readme() {
     '',
     '| Tool | Who it\'s for | What it does | Kind |',
     '|---|---|---|---|',
-    ...TOOLS.map((t) => '| **[' + t.name + '](' + gh(t) + ')**' + (t.demo ? ' ([demo](' + t.demo + '))' : '') + ' | ' + t.for + ' | ' + t.does + ' | ' + t.kind + ' |'),
+    ...TOOLS.map((t) => '| **[' + t.name + '](' + gh(t) + ')**' + (t.copy ? ' ([make a copy](' + t.copy + '))' : '') + (t.demo ? ' ([demo](' + t.demo + '))' : '') + ' | ' + t.for + ' | ' + t.does + ' | ' + t.kind + ' |'),
     '',
     '## Not sure where to start?',
     '',
@@ -31,9 +31,9 @@ function readme() {
     '',
     '- **Free and yours.** It lives in your own Google account. Hoagie Work Force can\'t see your data.',
     '- **Set up by copying one file.** Each guide says exactly what to click, including Google\'s "unverified app" screen and why it appears.',
-    '- **Made-up sample data** in every tool, so you can try it before you put in your own.',
+    '- **Try it safely first:** made-up sample data or a dry-run mode in every tool, before you put in your own.',
     '- **A troubleshooting table** that matches every error message to what to do.',
-    '- **A Claude and ChatGPT helper** in each repo\'s `ai/` folder.',
+    '- **A Claude and ChatGPT helper:** the one helper below covers every tool, and many repos have their own too.',
     '',
     '## Want it done for you?',
     '',
@@ -49,7 +49,7 @@ function readme() {
 }
 
 function html() {
-  const cards = TOOLS.map((t) => '<article><p class="kind">' + esc(t.kind) + '</p><h2><a href="' + gh(t) + '">' + esc(t.name) + '</a></h2><p class="for">' + esc(t.for) + '</p><p>' + esc(t.does) + '</p><p class="links"><a class="btn" href="' + gh(t) + '#readme">Get it free</a>' + (t.demo ? ' <a class="btn ghost" href="' + t.demo + '">See a demo</a>' : '') + '</p></article>').join('\n');
+  const cards = TOOLS.map((t) => '<article><p class="kind">' + esc(t.kind) + '</p><h2><a href="' + gh(t) + '">' + esc(t.name) + '</a></h2><p class="for">' + esc(t.for) + '</p><p>' + esc(t.does) + '</p><p class="links">' + (t.copy ? '<a class="btn" href="' + t.copy + '">Make a copy</a> <a class="btn ghost" href="' + gh(t) + '#readme">Setup guide</a>' : '<a class="btn" href="' + gh(t) + '#readme">Get it free</a>') + (t.chatgpt ? ' <a class="btn ghost" href="' + t.chatgpt + '">ChatGPT helper</a>' : '') + (t.demo ? ' <a class="btn ghost" href="' + t.demo + '">See a demo</a>' : '') + '</p></article>').join('\n');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -104,7 +104,7 @@ You help small-business owners find and set up the free Hoagie Work Force tool t
 
 ## The tools
 
-${TOOLS.map((t) => '- **' + t.name + '** (github.com/Hoaggie78/' + t.repo + '): for ' + t.for.toLowerCase() + '. ' + t.does + (t.demo ? ' Demo: ' + t.demo : '')).join('\n')}
+${TOOLS.map((t) => '- **' + t.name + '** (github.com/Hoaggie78/' + t.repo + '): for ' + t.for.toLowerCase() + '. ' + t.does + (t.copy ? ' Copy link: ' + t.copy : '') + (t.demo ? ' Demo: ' + t.demo : '')).join('\n')}
 
 ## How to match
 
@@ -112,7 +112,7 @@ Ask one question at a time: what kind of business, what they repeat every day or
 
 ## Setting up any Google Sheet tool
 
-Every Sheet tool installs the same way:
+If the tool has a copy link, open it, click Make a copy, and follow the setup guide in its repo; skip steps 1–4. The others install this way:
 1. Go to https://sheets.new and name the sheet.
 2. Extensions → Apps Script. Select everything in the code box and delete it.
 3. Open the tool's \`dist/…gs\` file on GitHub, click "Copy raw file", paste it in, and click Save.

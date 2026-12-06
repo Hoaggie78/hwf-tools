@@ -24,6 +24,25 @@
     "service": "HWF-101"
   },
   {
+    "repo": "HWFGoogle-inbox-sorter",
+    "name": "Inbox Sorter",
+    "for": "Law firms, clinics, accountants and contractors that get invoices, permits and forms by email",
+    "does": "Saves Gmail attachments into Google Drive folders by category, year and month, using rules you type into the sheet, and logs every file. An optional ChatGPT helper writes the rules with you.",
+    "kind": "Google Sheet",
+    "service": "HWF-101",
+    "copy": "https://docs.google.com/spreadsheets/d/16zWlD2HPTL2AmrSk4mixsqQizWUCxcTviwCz5iBJgiY/copy",
+    "chatgpt": "https://github.com/Hoaggie78/HWFGoogle-inbox-sorter/releases/download/v1.0.0/hoagie-inbox-sorter-helper.zip"
+  },
+  {
+    "repo": "HWFGoogle-doc-chaser",
+    "name": "Doc Chaser",
+    "for": "Accountants, bookkeepers, law firms and clinics waiting on client documents",
+    "does": "Checks each client's Drive folder and email thread, then drafts a polite reminder naming only the documents still missing. After 2 reminders it flags the client for a phone call.",
+    "kind": "Google Sheet",
+    "service": "HWF-101",
+    "copy": "https://docs.google.com/spreadsheets/d/1H3i1YFK4627nSCJCeX7ZWspL0gGHWVsxEzeJ99OooPA/copy"
+  },
+  {
     "repo": "hwf-listing-studio",
     "name": "Listing Studio",
     "for": "Makers, galleries and shops selling online",
