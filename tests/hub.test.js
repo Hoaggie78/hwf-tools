@@ -19,7 +19,8 @@ test('README, page and helper are built from tools.json', () => {
 test('every tool is listed everywhere, with the fields the pages need', () => {
   for (const t of b.TOOLS) {
     for (const k of ['repo', 'name', 'for', 'does', 'kind', 'service']) assert.ok(t[k], t.repo + ' ' + k);
-    assert.match(t.repo, /^hwf-[a-z-]+$/);
+    assert.match(t.repo, /^(hwf|HWFGoogle)-[a-z-]+$/);
+    if (t.copy) assert.match(t.copy, /^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/copy$/);
     assert.ok(read('README.md').includes('https://github.com/Hoaggie78/' + t.repo));
     assert.ok(read('docs/index.html').includes('https://github.com/Hoaggie78/' + t.repo));
     assert.ok(read('ai/claude/hoagie-tools/SKILL.md').includes(t.name));
@@ -28,7 +29,7 @@ test('every tool is listed everywhere, with the fields the pages need', () => {
 
 test('every listed repo exists next to this one (local check)', { skip: !fs.existsSync(path.join(root, '..', '_template')) && 'only on the builder\'s machine' }, () => {
   for (const t of b.TOOLS) {
-    const dir = path.join(root, '..', t.repo === 'hwf-daily-numbers' ? 'daily-numbers' : t.repo);
+    const dir = t.repo.startsWith('HWFGoogle-') ? path.join(root, '..', '..', 'HWFGoogle', t.repo) : path.join(root, '..', t.repo === 'hwf-daily-numbers' ? 'daily-numbers' : t.repo);
     assert.ok(fs.existsSync(path.join(dir, 'README.md')), 'missing local repo ' + t.repo);
   }
 });
